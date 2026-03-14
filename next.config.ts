@@ -20,7 +20,12 @@ const nextConfig: NextConfig = {
     ],
   },
   output: 'standalone',
-  transpilePackages: ['motion'],
+  transpilePackages: [
+    'motion',
+    '@mediapipe/hands',
+    '@mediapipe/drawing_utils',
+    '@mediapipe/camera_utils'
+  ],
   webpack: (config, {dev}) => {
     // HMR is disabled in AI Studio via DISABLE_HMR env var.
     // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
