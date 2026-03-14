@@ -1,0 +1,5 @@
+{
+  "name": "Iron Fist Boxing Trainer",
+  "description": "A virtual boxing practice game using hand tracking to detect punches and calculate power.",
+  "requestFramePermissions": ["camera"]
+}
